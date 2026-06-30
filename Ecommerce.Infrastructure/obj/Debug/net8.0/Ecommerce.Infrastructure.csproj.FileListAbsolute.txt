@@ -1,0 +1,17 @@
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\bin\Debug\net8.0\Ecommerce.Infrastructure.deps.json
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\bin\Debug\net8.0\Ecommerce.Infrastructure.dll
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\bin\Debug\net8.0\Ecommerce.Infrastructure.pdb
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\bin\Debug\net8.0\Ecommerce.Application.dll
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\bin\Debug\net8.0\Ecommerce.Domain.dll
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\bin\Debug\net8.0\Ecommerce.Application.pdb
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\bin\Debug\net8.0\Ecommerce.Domain.pdb
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\obj\Debug\net8.0\Ecommerce.Infrastructure.csproj.AssemblyReference.cache
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\obj\Debug\net8.0\Ecommerce.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\obj\Debug\net8.0\Ecommerce.Infrastructure.AssemblyInfoInputs.cache
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\obj\Debug\net8.0\Ecommerce.Infrastructure.AssemblyInfo.cs
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\obj\Debug\net8.0\Ecommerce.Infrastructure.csproj.CoreCompileInputs.cache
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\obj\Debug\net8.0\Ecommerc.43E367F3.Up2Date
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\obj\Debug\net8.0\Ecommerce.Infrastructure.dll
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\obj\Debug\net8.0\refint\Ecommerce.Infrastructure.dll
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\obj\Debug\net8.0\Ecommerce.Infrastructure.pdb
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Infrastructure\obj\Debug\net8.0\ref\Ecommerce.Infrastructure.dll

@@ -1,0 +1,11 @@
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Domain\bin\Debug\net8.0\Ecommerce.Domain.deps.json
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Domain\bin\Debug\net8.0\Ecommerce.Domain.dll
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Domain\bin\Debug\net8.0\Ecommerce.Domain.pdb
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.AssemblyInfoInputs.cache
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.AssemblyInfo.cs
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.csproj.CoreCompileInputs.cache
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.dll
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Domain\obj\Debug\net8.0\refint\Ecommerce.Domain.dll
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Domain\obj\Debug\net8.0\Ecommerce.Domain.pdb
+D:\RouteTasks\API\Session01\E-CommerceSess01\Ecommerce.Domain\obj\Debug\net8.0\ref\Ecommerce.Domain.dll

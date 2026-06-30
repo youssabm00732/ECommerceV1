@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\E-CommerceSess01.props" />
+</Project>
